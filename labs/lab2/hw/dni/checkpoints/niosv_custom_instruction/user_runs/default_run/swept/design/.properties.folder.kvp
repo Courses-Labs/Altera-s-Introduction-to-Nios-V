@@ -1,0 +1,5 @@
+22 serialization::archive 19 0 1 0 0 4 0 0 0 17 dms:cdms:sub_type 0 0 1 0
+0 5 6 design 28 dms:cdms:implicit_partitions
+1 5 0  34 dms:cdms:sld_ipgenerated_sdc_files
+2 5 175 H:/NiosV/inios-lab-24-3-v1/lab2/hw/dni/sandboxes/WIN-4JQGU4AEE0P_59496_0/sld/ipgen/alt_sld_fab_0/altera_internal_oscillator_atom_1911/synth/altera_internal_oscillator_atom.sdc 19 dms:property:top_db
+3 5 14 root_partition

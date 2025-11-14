@@ -1,0 +1,145 @@
+Flow report for top
+Tue Apr 15 10:22:30 2025
+Quartus Prime Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Flow Summary
+  2. Flow Settings
+  3. Flow Non-Default Global Settings
+  4. Flow Elapsed Time
+  5. Flow OS Summary
+  6. Flow Log
+  7. Legal Notice
+
+
+
++------------------------------------------------------------------------------+
+; Flow Summary                                                                 ;
++---------------------------------+--------------------------------------------+
+; Flow Status                     ; Successful - Tue Apr 15 10:22:30 2025      ;
+; Quartus Prime Version           ; 24.3.0 Build 212 11/18/2024 SC Pro Edition ;
+; Revision Name                   ; top                                        ;
+; Top-level Entity Name           ; top                                        ;
+; Family                          ; Stratix 10                                 ;
+; Device                          ; 1SG280HU2F50E2VG                           ;
+; Timing Models                   ; Final                                      ;
+; Power Models                    ; Final                                      ;
+; Device Status                   ; Final                                      ;
+; Logic utilization (in ALMs)     ; 2,760 / 933,120 ( < 1 % )                  ;
+; Total dedicated logic registers ; 3251                                       ;
+; Total pins                      ; 1 / 1,152 ( < 1 % )                        ;
+; Total block memory bits         ; 1,051,648 / 240,046,080 ( < 1 % )          ;
+; Total RAM Blocks                ; 68 / 11,721 ( < 1 % )                      ;
+; Total DSP Blocks                ; 0 / 5,760 ( 0 % )                          ;
+; Total DIB Channels              ; 0 / 75 ( 0 % )                             ;
+; Total HSSI RX channels          ; 0 / 96 ( 0 % )                             ;
+; Total HSSI TX channels          ; 0 / 96 ( 0 % )                             ;
+; Total HSSI HPS                  ; 0 / 1 ( 0 % )                              ;
+; Total HSSI EHIPs                ; 0 / 4 ( 0 % )                              ;
+; Total PLLs                      ; 0 / 184 ( 0 % )                            ;
++---------------------------------+--------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 04/15/2025 10:11:35 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; top                 ;
++-------------------+---------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                                                        ;
++------------------------+---------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+; Assignment Name        ; Value                                                                                                               ; Default Value ; Entity Name ; Section Id ;
++------------------------+---------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+; COMPILER_SIGNATURE_ID  ; 345040290481.174473709512944                                                                                        ; --            ; --          ; --         ;
+; MAX_CORE_JUNCTION_TEMP ; 100                                                                                                                 ; --            ; --          ; --         ;
+; MIN_CORE_JUNCTION_TEMP ; 0                                                                                                                   ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/dni/sandboxes/WIN-4JQGU4AEE0P_12944_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.cmp      ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/dni/sandboxes/WIN-4JQGU4AEE0P_12944_0/sld/ipgen/alt_sld_fab_0.ip                     ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/jtag_uart/jtag_uart.cmp                                                       ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/jtag_uart.ip                                                                  ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/ram/ram.cmp                                                                   ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/ram.ip                                                                        ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_clock_in/sys_clock_in.cmp                                                 ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_clock_in.ip                                                               ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_intel_niosv_m_0/sys_intel_niosv_m_0.cmp                                   ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_intel_niosv_m_0.ip                                                        ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_reset_in/sys_reset_in.cmp                                                 ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_reset_in.ip                                                               ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/sys/sys.cmp                                                                          ; --            ; --          ; --         ;
+; MISC_FILE              ; H:/NiosV/inios-lab-24-3-v1/lab/sys.qsys                                                                             ; --            ; --          ; --         ;
+; SLD_FILE               ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/jtag_uart/jtag_uart.regmap                                                    ; --            ; --          ; --         ;
+; SLD_FILE               ; H:/NiosV/inios-lab-24-3-v1/lab/sys/sys.regmap                                                                       ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/dni/sandboxes/WIN-4JQGU4AEE0P_12944_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.sopcinfo ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/jtag_uart/jtag_uart.sopcinfo                                                  ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/ram/ram.sopcinfo                                                              ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_clock_in/sys_clock_in.sopcinfo                                            ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_intel_niosv_m_0/sys_intel_niosv_m_0.sopcinfo                              ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/ip/sys/sys_reset_in/sys_reset_in.sopcinfo                                            ; --            ; --          ; --         ;
+; SOPCINFO_FILE          ; H:/NiosV/inios-lab-24-3-v1/lab/sys/sys.sopcinfo                                                                     ; --            ; --          ; --         ;
++------------------------+---------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+
+
++------------------------------------------------------+
+; Flow Elapsed Time                                    ;
++-----------------+--------------+---------------------+
+; Module Name     ; Elapsed Time ; Peak Virtual Memory ;
++-----------------+--------------+---------------------+
+; Synthesis       ; 00:00:57     ; 1230 MB             ;
+; Fitter          ; 00:08:15     ; 18106 MB            ;
+; Timing Analyzer ; 00:00:23     ; 5232 MB             ;
+; Assembler       ; 00:01:11     ; 10813 MB            ;
+; Total           ; 00:10:46     ; --                  ;
++-----------------+--------------+---------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                        ;
++-----------------+------------------+---------------------+------------+----------------+
+; Module Name     ; Machine Hostname ; OS Name             ; OS Version ; Processor type ;
++-----------------+------------------+---------------------+------------+----------------+
+; Synthesis       ; WIN-4JQGU4AEE0P  ; Windows Server 2019 ; 10.0.17763 ; x86_64         ;
+; Fitter          ; WIN-4JQGU4AEE0P  ; Windows Server 2019 ; 10.0.17763 ; x86_64         ;
+; Timing Analyzer ; WIN-4JQGU4AEE0P  ; Windows Server 2019 ; 10.0.17763 ; x86_64         ;
+; Assembler       ; WIN-4JQGU4AEE0P  ; Windows Server 2019 ; 10.0.17763 ; x86_64         ;
++-----------------+------------------+---------------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_syn --read_settings_files=on --write_settings_files=off top -c top
+quartus_fit --read_settings_files=on --write_settings_files=off top -c top
+quartus_sta top -c top --mode=finalize
+quartus_asm --read_settings_files=on --write_settings_files=off top -c top
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2024  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the Intel FPGA Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+

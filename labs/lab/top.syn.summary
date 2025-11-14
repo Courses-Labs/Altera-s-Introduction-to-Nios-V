@@ -1,0 +1,9 @@
+Synthesis Status : Successful - Tue Apr 15 10:12:30 2025
+Revision Name : top
+Top-level Entity Name : top
+Family : Stratix 10
+Quartus Prime Version : 24.3.0 Build 212 11/18/2024 SC Pro Edition
+Device : 1SG280HU2F50E2VG
+Logic utilization estimate (in ALMs) : 3,031 / 933,120 ( < 1 % )
+Total dedicated logic registers : 3244
+Estimated DSP Blocks Post-Merging : 0

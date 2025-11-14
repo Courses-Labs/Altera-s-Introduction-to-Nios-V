@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2023.08.18.11:02:16"
+ outputDirectory="H:/lab2/niosv_custom_instruction_project/hw/issp_out_ip/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Stratix 10"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="1SG280HU2F50E2VG"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="2"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="sources" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="source" direction="output" role="source" width="1" />
+  </interface>
+  <interface name="probes" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="probe" direction="input" role="probe" width="1" />
+  </interface>
+ </perimeter>
+ <entity kind="issp_out_ip" version="1.0" name="issp_out_ip">
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="1SG280HU2F50E2VG" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Stratix 10" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="2" />
+  <generatedFiles>
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\synth\issp_out_ip.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\synth\issp_out_ip.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file path="H:/lab2/niosv_custom_instruction_project/hw/issp_out_ip.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="H:/intelfpga_pro/23.1/ip/altera/sld/jtag/altera_in_system_sources_probes/altera_in_system_sources_probes_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="issp_out_ip">"Generating: issp_out_ip"</message>
+   <message level="Info" culprit="issp_out_ip">"Generating: altsource_probe_top"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="altera_in_system_sources_probes"
+   version="19.2.1"
+   name="altsource_probe_top">
+  <parameter name="create_source_clock" value="false" />
+  <parameter name="instance_id" value="NONE" />
+  <parameter name="source_initial_value" value="0" />
+  <parameter name="sld_auto_instance_index" value="YES" />
+  <parameter name="sld_instance_index" value="0" />
+  <parameter name="probe_width" value="1" />
+  <parameter name="source_width" value="1" />
+  <parameter name="create_source_clock_enable" value="false" />
+  <parameter name="device_family" value="Stratix 10" />
+  <parameter name="enable_metastability" value="NO" />
+  <parameter name="gui_use_auto_index" value="true" />
+  <generatedFiles>
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\altera_in_system_sources_probes_1921\synth\altsource_probe_top.v"
+       attributes="" />
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\altera_in_system_sources_probes_1921\synth\altera_in_system_sources_probes.sdc"
+       attributes="NO_SDC_PROMOTION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\altera_in_system_sources_probes_1921\synth\altsource_probe_top.v"
+       attributes="" />
+   <file
+       path="H:\lab2\niosv_custom_instruction_project\hw\issp_out_ip\altera_in_system_sources_probes_1921\synth\altera_in_system_sources_probes.sdc"
+       attributes="NO_SDC_PROMOTION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="H:/intelfpga_pro/23.1/ip/altera/sld/jtag/altera_in_system_sources_probes/altera_in_system_sources_probes_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="issp_out_ip" as="in_system_sources_probes_0" />
+  <messages>
+   <message level="Info" culprit="issp_out_ip">"Generating: altsource_probe_top"</message>
+  </messages>
+ </entity>
+</deploy>

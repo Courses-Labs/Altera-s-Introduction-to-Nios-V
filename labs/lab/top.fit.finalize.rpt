@@ -1,0 +1,86 @@
+Fitter Finalize Stage Report for top
+Tue Apr 15 10:20:44 2025
+Quartus Prime Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Routing Usage Summary
+  3. Finalize Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2024  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the Intel FPGA Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------+
+; Routing Usage Summary                                         ;
++--------------------------------+------------------------------+
+; Routing Resource Type          ; Usage                        ;
++--------------------------------+------------------------------+
+; Block Input Muxes              ; 2 / 675,444 ( < 1 % )        ;
+; Block interconnects            ; 13,515 / 9,132,912 ( < 1 % ) ;
+; C16 interconnects              ; 65 / 226,512 ( < 1 % )       ;
+; C2 interconnects               ; 1,433 / 1,359,072 ( < 1 % )  ;
+; C3 interconnects               ; 2,642 / 2,758,032 ( < 1 % )  ;
+; C4 interconnects               ; 2,283 / 1,772,208 ( < 1 % )  ;
+; CLOCK_INVERTs                  ; 8 / 7,616 ( < 1 % )          ;
+; DCM_muxes                      ; 1 / 1,632 ( < 1 % )          ;
+; Direct links                   ; 2,777 / 9,132,912 ( < 1 % )  ;
+; GAP Interconnects              ; 1 / 267,192 ( < 1 % )        ;
+; GAPs                           ; 0 / 29,304 ( 0 % )           ;
+; HIO Buffers                    ; 2 / 209,664 ( < 1 % )        ;
+; Horizontal Buffers             ; 0 / 176,364 ( 0 % )          ;
+; Horizontal_clock_segment_muxes ; 6 / 7,488 ( < 1 % )          ;
+; Programmable Inverts           ; 73 / 318,960 ( < 1 % )       ;
+; R10 interconnects              ; 2,839 / 2,456,208 ( < 1 % )  ;
+; R2 interconnects               ; 1,826 / 2,265,120 ( < 1 % )  ;
+; R24 interconnects              ; 89 / 293,040 ( < 1 % )       ;
+; R24/C16 interconnect drivers   ; 113 / 453,024 ( < 1 % )      ;
+; R4 interconnects               ; 3,539 / 3,248,028 ( < 1 % )  ;
+; Row Clock Tap-Offs             ; 394 / 725,544 ( < 1 % )      ;
+; Switchbox_clock_muxes          ; 42 / 41,600 ( < 1 % )        ;
+; Vertical_seam_tap_muxes        ; 40 / 22,848 ( < 1 % )        ;
++--------------------------------+------------------------------+
+
+
++-------------------+
+; Finalize Messages ;
++-------------------+
+Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+    Info: Processing started: Tue Apr 15 10:12:33 2025
+    Info: System process ID: 15176
+Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off top -c top
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = top
+Info: Revision = top
+Info (18258): Fitter Physical Synthesis operations beginning
+Info (18259): Fitter Physical Synthesis operations ending: elapsed time is 00:00:01
+Critical Warning (24605): There are 96 unused RX channels and 96 unused TX channels in the design.
+    Info (24606): Add the QSF assignment 'set_instance_assignment -name PRESERVE_UNUSED_XCVR_CHANNEL ON -to <pin_name>' for each unused channel that will be used in future.
+    Info (24607): The above QSF assignment will preserve the performance of specified channels over time.
+Info (16557): Fitter post-fit operations ending: elapsed time is 00:01:19
+
+

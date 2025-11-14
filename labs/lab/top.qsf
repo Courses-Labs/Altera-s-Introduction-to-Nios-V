@@ -1,0 +1,24 @@
+set_global_assignment -name TOP_LEVEL_ENTITY top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 21.3.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "09:08:43  JULY 26, 2021"
+set_global_assignment -name LAST_QUARTUS_VERSION "24.3.0 Pro Edition"
+set_global_assignment -name FAMILY "Stratix 10"
+set_global_assignment -name DEVICE 1SG280HU2F50E2VG
+set_global_assignment -name SDC_FILE top.sdc
+set_global_assignment -name SDC_FILE jtag.sdc
+set_global_assignment -name VERILOG_FILE top.v
+set_global_assignment -name STRATIXV_CONFIGURATION_SCHEME "ACTIVE SERIAL X4"
+set_global_assignment -name USE_PWRMGT_SCL SDM_IO14
+set_global_assignment -name USE_PWRMGT_SDA SDM_IO11
+set_global_assignment -name PWRMGT_SLAVE_DEVICE0_ADDRESS 4F
+set_global_assignment -name ACTIVE_SERIAL_CLOCK AS_FREQ_115MHZ_IOSC
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_location_assignment PIN_BH33 -to clk
+set_global_assignment -name IP_FILE ip/sys/sys_clock_in.ip
+set_global_assignment -name IP_FILE ip/sys/sys_reset_in.ip
+set_global_assignment -name QSYS_FILE sys.qsys
+set_global_assignment -name IP_FILE ip/sys/ram.ip
+set_global_assignment -name IP_FILE ip/sys/jtag_uart.ip
+set_global_assignment -name BOARD default
+set_global_assignment -name IP_FILE ip/sys/sys_intel_niosv_m_0.ip

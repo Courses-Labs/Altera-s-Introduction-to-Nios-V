@@ -1,0 +1,19 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/alt_busy_sleep.c.obj: \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/src/alt_busy_sleep.c \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/limits.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/syslimits.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/limits.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/syslimits.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/system.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/linker.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/alt_types.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_timestamp.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/intel_niosv.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/alt_types.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/priv/alt_busy_sleep.h

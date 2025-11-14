@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="altera_s10_configuration_clock_1914/sim/altera_s10_configuration_clock.v"
+   type="VERILOG"
+   library="altera_s10_configuration_clock_1914" />
+ <file
+   path="sim/clock_config_ip.v"
+   type="VERILOG"
+   library="clock_config_ip"
+   hasInlineConfiguration="true" />
+ <topLevel name="clock_config_ip.clock_config_ip" />
+ <deviceFamily name="stratix10" />
+ <device name="1SG280HU2F50E2VG" />
+</simPackage>

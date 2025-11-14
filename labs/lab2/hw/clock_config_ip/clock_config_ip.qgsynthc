@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<node xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:altera="http://www.altera.com/XMLSchema/Qsys/SystemTree">
+  <instanceKey xsi:type="xs:string">clock_config_ip</instanceKey>
+  <instanceData xsi:type="data">
+    <parameters></parameters>
+    <interconnectAssignments></interconnectAssignments>
+    <className>clock_config_ip</className>
+    <version>1.0</version>
+    <name>clock_config_ip</name>
+    <uniqueName>clock_config_ip</uniqueName>
+    <nonce>0</nonce>
+    <incidentConnections></incidentConnections>
+  </instanceData>
+  <children>
+    <node>
+      <instanceKey xsi:type="xs:string">s10_configuration_clock_0</instanceKey>
+      <instanceData xsi:type="data">
+        <parameters>
+          <parameter>
+            <name>CBX_AUTO_BLACKBOX</name>
+            <value>ALL</value>
+          </parameter>
+          <parameter>
+            <name>CLOCK_FREQUENCY</name>
+            <value>UNKNOWN</value>
+          </parameter>
+          <parameter>
+            <name>DEVICE_FAMILY</name>
+            <value>Stratix 10</value>
+          </parameter>
+          <parameter>
+            <name>DEVICE_ID</name>
+            <value>UNKNOWN</value>
+          </parameter>
+          <parameter>
+            <name>INFORMATION</name>
+            <value>If external clock is used (connect to OSC_CLK_1) then the configuration clock runs at 250Mhz.&lt;br&gt;</value>
+          </parameter>
+          <parameter>
+            <name>PART_NAME</name>
+            <value>1SG280HU2F50E2VG</value>
+          </parameter>
+        </parameters>
+        <interconnectAssignments></interconnectAssignments>
+        <className>altera_s10_configuration_clock</className>
+        <version>19.1.4</version>
+        <name>s10_configuration_clock_0</name>
+        <uniqueName>altera_s10_configuration_clock</uniqueName>
+        <fixedName>altera_s10_configuration_clock</fixedName>
+        <nonce>0</nonce>
+        <incidentConnections></incidentConnections>
+        <path>clock_config_ip.s10_configuration_clock_0</path>
+      </instanceData>
+      <children></children>
+    </node>
+  </children>
+</node>

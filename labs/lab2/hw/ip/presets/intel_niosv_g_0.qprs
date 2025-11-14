@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ip>
+ <presets version="12.1">
+  <preset
+     name="intel_niosv_g_0"
+     kind="intel_niosv_g"
+     version="ALL"
+     description=""
+     board="Intel Agilex 7 F-Series FPGA Development Kit DK-DEV-AGF014EA"
+     preset_category="Presets">
+   <parameter name="peripheralRegionBBase" value="0" />
+   <parameter name="enableDebug" value="true" />
+   <parameter name="enableDebugReset" value="false" />
+   <parameter name="CUSTOM_OP" value="CUSTOM0,CUSTOM1" />
+   <parameter
+       name="opcode"
+       value="CUSTOM0,CUSTOM1,CUSTOM1,CUSTOM1,CUSTOM1,CUSTOM1,CUSTOM1,CUSTOM1,CUSTOM1" />
+   <parameter name="enableMulDiv" value="true" />
+   <parameter name="useResetReq" value="false" />
+   <parameter name="peripheralRegionASize" value="524288" />
+   <parameter name="resetSlave" value="onchip_memory2_0.s1" />
+   <parameter name="SUB_OP" value="xxx,xxx" />
+   <parameter name="funct3" value="xxx,000,001,010,011,100,101,110,111" />
+   <parameter name="funct7_u" value="xxx,xxx,xxx,xxx,xxx,xxx,xxx,xxx,xxx" />
+   <parameter name="instCacheSize" value="4096" />
+   <parameter name="resetOffset" value="0" />
+   <parameter name="peripheralRegionABase" value="524288" />
+   <parameter name="peripheralRegionBSize" value="0" />
+   <parameter
+       name="mnemonic"
+       value="basic_operations,comp_1s,comp_2s,multiply,bit_reversal,byte_reversal,word_reversal,merge_lower,merge_higher" />
+   <parameter name="funct7_l" value="xxxx,xxxx,xxxx,xxxx,xxxx,xxxx,xxxx,xxxx,xxxx" />
+   <parameter name="dataCacheSize" value="4096" />
+  </preset>
+ </presets>
+</ip>

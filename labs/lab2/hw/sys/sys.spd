@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="altera_merlin_axi_translator_1921/sim/sys_altera_merlin_axi_translator_1921_uetfduq.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_axi_translator_1921" />
+ <file
+   path="altera_merlin_slave_translator_191/sim/sys_altera_merlin_slave_translator_191_x56fcki.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_slave_translator_191" />
+ <file
+   path="altera_merlin_axi_master_ni_1941/sim/altera_merlin_address_alignment.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_axi_master_ni_1941" />
+ <file
+   path="altera_merlin_axi_master_ni_1941/sim/sys_altera_merlin_axi_master_ni_1941_dfsyzvi.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_axi_master_ni_1941" />
+ <file
+   path="altera_merlin_slave_agent_191/sim/sys_altera_merlin_slave_agent_191_ncfkfri.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_slave_agent_191" />
+ <file
+   path="altera_merlin_slave_agent_191/sim/altera_merlin_burst_uncompressor.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_slave_agent_191" />
+ <file
+   path="altera_avalon_sc_fifo_1931/sim/sys_altera_avalon_sc_fifo_1931_vhmcgqy.v"
+   type="VERILOG"
+   library="altera_avalon_sc_fifo_1931" />
+ <file
+   path="altera_merlin_router_1921/sim/sys_altera_merlin_router_1921_n7k5ymq.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_router_1921" />
+ <file
+   path="altera_merlin_router_1921/sim/sys_altera_merlin_router_1921_f4futia.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_router_1921" />
+ <file
+   path="altera_merlin_router_1921/sim/sys_altera_merlin_router_1921_6bxtagi.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_router_1921" />
+ <file
+   path="altera_merlin_router_1921/sim/sys_altera_merlin_router_1921_paprkaq.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_router_1921" />
+ <file
+   path="altera_merlin_traffic_limiter_191/sim/sys_altera_merlin_traffic_limiter_altera_avalon_sc_fifo_191_mxhyghq.v"
+   type="VERILOG"
+   library="altera_merlin_traffic_limiter_191"
+   hasInlineConfiguration="true" />
+ <file
+   path="altera_merlin_traffic_limiter_191/sim/altera_merlin_reorder_memory.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_traffic_limiter_191" />
+ <file
+   path="altera_merlin_traffic_limiter_191/sim/altera_avalon_st_pipeline_base.v"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_traffic_limiter_191" />
+ <file
+   path="altera_merlin_traffic_limiter_191/sim/sys_altera_merlin_traffic_limiter_191_6blplji.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_traffic_limiter_191" />
+ <file
+   path="altera_avalon_st_pipeline_stage_1930/sim/sys_altera_avalon_st_pipeline_stage_1930_bv2ucky.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_avalon_st_pipeline_stage_1930" />
+ <file
+   path="altera_avalon_st_pipeline_stage_1930/sim/altera_avalon_st_pipeline_base.v"
+   type="SYSTEM_VERILOG"
+   library="altera_avalon_st_pipeline_stage_1930" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/sys_altera_merlin_burst_adapter_altera_avalon_st_pipeline_stage_1923_jnczlpq.v"
+   type="VERILOG"
+   library="altera_merlin_burst_adapter_1923"
+   hasInlineConfiguration="true" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/sys_altera_merlin_burst_adapter_1923_ulys7ly.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_merlin_burst_adapter_uncmpr.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_merlin_burst_adapter_13_1.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_merlin_burst_adapter_new.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_incr_burst_converter.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_wrap_burst_converter.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_default_burst_converter.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_burst_adapter_1923/sim/altera_merlin_address_alignment.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_burst_adapter_1923" />
+ <file
+   path="altera_merlin_demultiplexer_1921/sim/sys_altera_merlin_demultiplexer_1921_fjlmjay.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_demultiplexer_1921" />
+ <file
+   path="altera_merlin_demultiplexer_1921/sim/sys_altera_merlin_demultiplexer_1921_cdrhr5i.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_demultiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/sys_altera_merlin_multiplexer_1921_wtvmzza.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/altera_merlin_arbitrator.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/sys_altera_merlin_multiplexer_1921_w4onowy.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/altera_merlin_arbitrator.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_demultiplexer_1921/sim/sys_altera_merlin_demultiplexer_1921_5zn5tja.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_demultiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/sys_altera_merlin_multiplexer_1921_t5seovy.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/altera_merlin_arbitrator.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/sys_altera_merlin_multiplexer_1921_avl4ecq.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_merlin_multiplexer_1921/sim/altera_merlin_arbitrator.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_merlin_multiplexer_1921" />
+ <file
+   path="altera_mm_interconnect_1920/sim/sys_altera_mm_interconnect_1920_asctz3i.v"
+   type="VERILOG"
+   library="altera_mm_interconnect_1920"
+   hasInlineConfiguration="true" />
+ <file
+   path="altera_irq_mapper_2000/sim/sys_altera_irq_mapper_2000_jmwos4i.sv"
+   type="SYSTEM_VERILOG"
+   library="altera_irq_mapper_2000" />
+ <file
+   path="altera_reset_controller_1921/sim/altera_reset_controller.v"
+   type="VERILOG"
+   library="altera_reset_controller_1921" />
+ <file
+   path="altera_reset_controller_1921/sim/altera_reset_synchronizer.v"
+   type="VERILOG"
+   library="altera_reset_controller_1921" />
+ <file
+   path="altera_reset_controller_1921/sim/altera_reset_controller.sdc"
+   type="SDC_ENTITY"
+   library="altera_reset_controller_1921" />
+ <file
+   path="sim/sys.v"
+   type="VERILOG"
+   library="sys"
+   hasInlineConfiguration="true" />
+ <topLevel name="sys.sys" />
+ <deviceFamily name="stratix10" />
+ <device name="1SG280HU2F50E2VG" />
+ <modelMap
+   controllerPath="sys.onchip_memory2_0"
+   modelPath="sys.onchip_memory2_0" />
+</simPackage>

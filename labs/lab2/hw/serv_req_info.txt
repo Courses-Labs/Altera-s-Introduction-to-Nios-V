@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_error>
+	<sub_system>ERR</sub_system>
+	<callstack>	0x7ffce56c1940: dni_orch + 0x11940 (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x3590)
+	0x7ffcf9921cf5: ucrtbase + 0x11cf5 (_execute_onexit_table + 0x155)
+	0x7ffcf9921c1a: ucrtbase + 0x11c1a (_execute_onexit_table + 0x7a)
+	0x7ffcf9921bd3: ucrtbase + 0x11bd3 (_execute_onexit_table + 0x33)
+	0x7ffce56bf640: dni_orch + 0xf640 (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x1290)
+	0x7ffce56be72d: dni_orch + 0xe72d (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x37d)
+	0x7ffce56bea0d: dni_orch + 0xea0d (?is_developer_debug@ORCH_UTIL@@YA_NXZ + 0x65d)
+	0x7ffcfcfe5d36: ntdll + 0x25d36 (RtlAnsiStringToUnicodeString + 0x296)
+	0x7ffcfd015e3c: ntdll + 0x55e3c (LdrUnloadAlternateResourceModuleEx + 0x2dc)
+	0x7ffcfd0158ae: ntdll + 0x558ae (RtlCreateEnvironmentEx + 0x45e)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd015afe: ntdll + 0x55afe (RtlCreateEnvironmentEx + 0x6ae)
+	0x7ffcfd0026e8: ntdll + 0x426e8 (LdrUnloadDll + 0x118)
+	0x7ffcfd002662: ntdll + 0x42662 (LdrUnloadDll + 0x92)
+	0x7ffcf9594afd: KERNELBASE + 0x14afd (FreeLibrary + 0x1d)
+	0x7ffcebf41fc8: mega_qsysipc_jni_stub + 0x1fc8 (Java_com_altera_qsys_ipc_QsysIPCNativeInterface_nativeShutDownJNIModule + 0x6c8)
+	0x7ffcebf41908: mega_qsysipc_jni_stub + 0x1908 (Java_com_altera_qsys_ipc_QsysIPCNativeInterface_nativeShutDownJNIModule + 0x8)
+	0x22c4bc5d620:
+	0x22cac618407:
+	0x22cae369d07:
+	0x22bffffffff:
+	0x22c4bc594fd:
+	0x61eb944a7:
+	0x22c4bc5d2f5:
+	0x31506fee3f:
+	0x22cac617fe7:
+	0x31506feea7:
+	0x22cac61b23f:
+</callstack>
+	<error>*** Fatal Error: Access Violation at 00007FFCE56C1941</error>
+	<date>Tue Apr 15 11:50:00 2025
+</date>
+	<version>Version 24.3.0 Build 212 11/18/2024 SC Pro Edition</version>
+</internal_error>

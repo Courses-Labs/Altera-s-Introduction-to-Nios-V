@@ -1,0 +1,18 @@
+# system info issp_out_ip on 2023.08.18.11:02:13
+system_info:
+name,value
+DEVICE,1SG280HU2F50E2VG
+DEVICE_FAMILY,Stratix 10
+GENERATION_ID,0
+#
+#
+# Files generated for issp_out_ip on 2023.08.18.11:02:13
+files:
+filepath,kind,attributes,module,is_top
+sim/issp_out_ip.v,VERILOG,CONTAINS_INLINE_CONFIGURATION,issp_out_ip,true
+altera_in_system_sources_probes_1921/sim/altsource_probe.v,VERILOG,,altsource_probe,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+issp_out_ip.in_system_sources_probes_0,altsource_probe

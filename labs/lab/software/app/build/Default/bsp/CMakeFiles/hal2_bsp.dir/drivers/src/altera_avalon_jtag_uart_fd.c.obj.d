@@ -1,0 +1,19 @@
+bsp/CMakeFiles/hal2_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj: \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/drivers/src/altera_avalon_jtag_uart_fd.c \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/alt_types.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_dev.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/system.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/linker.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_llist.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/priv/alt_dev_llist.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/drivers/inc/altera_avalon_jtag_uart.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_alarm.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_llist.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/priv/alt_alarm.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/alt_warning.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/os/alt_hooks.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/os/alt_sem.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/priv/alt_no_error.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/os/alt_flag.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/drivers/inc/altera_avalon_jtag_uart_fd.h

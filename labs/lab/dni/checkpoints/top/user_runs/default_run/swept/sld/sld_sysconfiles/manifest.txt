@@ -1,0 +1,7 @@
+22 serialization::archive 19 0 1 0 0 7 0 0 0 22 alt_sld_fab_0.sopcinfo 0 0 10 text_model 0 0 0 1 1 
+ 18 jtag_uart.sopcinfo 10 text_model 0 1 1 
+ 12 ram.sopcinfo 10 text_model 0 1 1 
+ 12 sys.sopcinfo 10 text_model 0 1 1 
+ 21 sys_clock_in.sopcinfo 10 text_model 0 1 1 
+ 28 sys_intel_niosv_m_0.sopcinfo 10 text_model 0 1 1 
+ 21 sys_reset_in.sopcinfo 10 text_model 0 1 1 

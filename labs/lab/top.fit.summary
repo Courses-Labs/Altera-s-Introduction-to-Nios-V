@@ -1,0 +1,21 @@
+Fitter Status : Successful - Tue Apr 15 10:20:51 2025
+Quartus Prime Version : 24.3.0 Build 212 11/18/2024 SC Pro Edition
+Revision Name : top
+Top-level Entity Name : top
+Family : Stratix 10
+Device : 1SG280HU2F50E2VG
+Timing Models : Final
+Power Models : Final
+Device Status : Final
+Logic utilization (in ALMs) : 2,760 / 933,120 ( < 1 % )
+Total dedicated logic registers : 3251
+Total pins : 1 / 1,152 ( < 1 % )
+Total block memory bits : 1,051,648 / 240,046,080 ( < 1 % )
+Total RAM Blocks : 68 / 11,721 ( < 1 % )
+Total DSP Blocks : 0 / 5,760 ( 0 % )
+Total DIB Channels : 0 / 75 ( 0 % )
+Total HSSI RX channels : 0 / 96 ( 0 % )
+Total HSSI TX channels : 0 / 96 ( 0 % )
+Total HSSI HPS : 0 / 1 ( 0 % )
+Total HSSI EHIPs : 0 / 4 ( 0 % )
+Total PLLs : 0 / 184 ( 0 % )

@@ -1,0 +1,16 @@
+<session>
+  <display_attributes/>
+  <instance enable_logging="true" entity_name="issp_rst_src" is_auto_node="true" name="rst_src">
+    <node_ip_info instance_id="0" mfg_id="110" node_id="9" version="0"/>
+    <sources>
+      <source name="issp_reset"/>
+    </sources>
+    <probes>
+      <probe name="bsp_reset_n"/>
+    </probes>
+    <view>
+      <view_node expanded="true" index="0" node_type="probe" view_type="independent"/>
+      <view_node expanded="true" index="0" node_type="source" view_type="independent"/>
+    </view>
+  </instance>
+</session>

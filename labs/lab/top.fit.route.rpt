@@ -1,0 +1,496 @@
+Fitter Route Stage Report for top
+Tue Apr 15 10:19:05 2025
+Quartus Prime Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Nets with Highest Wire Count
+  3. Delay Chain Summary
+  4. Routing Usage Summary
+  5. Route Messages
+  6. Estimated Delay Added for Hold Timing Summary
+  7. Estimated Delay Added for Hold Timing Details
+  8. Global Router Wire Utilization Map
+  9. Peak Wire Demand Summary
+ 10. Peak Wire Demand Details
+ 11. Peak Total Grid Crossings
+ 12. Global Router Congestion Hotspot Summary
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2024  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the Intel FPGA Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++------------------------------------------------------------------------------+
+; Nets with Highest Wire Count                                                 ;
++----------------------------------------------+----------------------+--------+
+; Net                                          ; Number of Wires Used ; Fanout ;
++----------------------------------------------+----------------------+--------+
+; u0|mm_interconnect_0|cmd_mux_002|Select_89~1 ; 134                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_86~1 ; 118                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_93~1 ; 117                  ; 1025   ;
+; u0|rst_controller|r_sync_rst                 ; 116                  ; 115    ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_90~2 ; 114                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_84~1 ; 114                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_94~1 ; 113                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_92~1 ; 110                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_91~1 ; 105                  ; 1025   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_87~1 ; 103                  ; 1025   ;
++----------------------------------------------+----------------------+--------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Delay Chain Summary                                                                                                                                   ;
++------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+; Name ; Pin Type ; Input Delay Chain 0 ; Output Delay Chain ; OE Delay Chain ; IO_12_LANE Input Data Delay Chain ; IO_12_LANE Input Strobe Delay Chain ;
++------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+; clk  ; Input    ; 0                   ; --                 ; --             ; --                                ; --                                  ;
++------+----------+---------------------+--------------------+----------------+-----------------------------------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Routing Usage Summary                                         ;
++--------------------------------+------------------------------+
+; Routing Resource Type          ; Usage                        ;
++--------------------------------+------------------------------+
+; Block Input Muxes              ; 2 / 675,444 ( < 1 % )        ;
+; Block interconnects            ; 13,515 / 9,132,912 ( < 1 % ) ;
+; C16 interconnects              ; 65 / 226,512 ( < 1 % )       ;
+; C2 interconnects               ; 1,433 / 1,359,072 ( < 1 % )  ;
+; C3 interconnects               ; 2,642 / 2,758,032 ( < 1 % )  ;
+; C4 interconnects               ; 2,283 / 1,772,208 ( < 1 % )  ;
+; CLOCK_INVERTs                  ; 8 / 7,616 ( < 1 % )          ;
+; DCM_muxes                      ; 1 / 1,632 ( < 1 % )          ;
+; Direct links                   ; 2,777 / 9,132,912 ( < 1 % )  ;
+; GAP Interconnects              ; 1 / 267,192 ( < 1 % )        ;
+; GAPs                           ; 0 / 29,304 ( 0 % )           ;
+; HIO Buffers                    ; 2 / 209,664 ( < 1 % )        ;
+; Horizontal Buffers             ; 0 / 176,364 ( 0 % )          ;
+; Horizontal_clock_segment_muxes ; 6 / 7,488 ( < 1 % )          ;
+; Programmable Inverts           ; 73 / 318,960 ( < 1 % )       ;
+; R10 interconnects              ; 2,839 / 2,456,208 ( < 1 % )  ;
+; R2 interconnects               ; 1,826 / 2,265,120 ( < 1 % )  ;
+; R24 interconnects              ; 89 / 293,040 ( < 1 % )       ;
+; R24/C16 interconnect drivers   ; 113 / 453,024 ( < 1 % )      ;
+; R4 interconnects               ; 3,539 / 3,248,028 ( < 1 % )  ;
+; Row Clock Tap-Offs             ; 394 / 725,544 ( < 1 % )      ;
+; Switchbox_clock_muxes          ; 42 / 41,600 ( < 1 % )        ;
+; Vertical_seam_tap_muxes        ; 40 / 22,848 ( < 1 % )        ;
++--------------------------------+------------------------------+
+
+
++----------------+
+; Route Messages ;
++----------------+
+Info (20030): Parallel compilation is enabled and will use 8 of the 8 processors detected
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+    Info: Processing started: Tue Apr 15 10:12:33 2025
+    Info: System process ID: 15176
+Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off top -c top
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = top
+Info: Revision = top
+Info (22300): Design uses Placement Effort Multiplier = 1.0.
+Info (170193): Fitter routing operations beginning
+Info (20215): Router estimated peak short interconnect demand : 34% of down directional wire in region X112_Y120 to X119_Y127
+    Info (20265): Estimated peak short right directional wire demand : 17% in region X104_Y112 to X111_Y119
+    Info (20265): Estimated peak short left directional wire demand : 10% in region X112_Y112 to X119_Y119
+    Info (20265): Estimated peak short up directional wire demand : 31% in region X104_Y112 to X111_Y119
+    Info (20265): Estimated peak short down directional wire demand : 34% in region X112_Y120 to X119_Y127
+Info (20215): Router estimated peak long high speed interconnect demand : 67% of right directional wire in region X96_Y112 to X103_Y119
+    Info (20265): Estimated peak long high speed right directional wire demand : 67% in region X96_Y112 to X103_Y119
+    Info (20265): Estimated peak long high speed left directional wire demand : 27% in region X112_Y104 to X119_Y111
+    Info (20265): Estimated peak long high speed up directional wire demand : 9% in region X104_Y104 to X111_Y111
+    Info (20265): Estimated peak long high speed down directional wire demand : 1% in region X24_Y336 to X31_Y343
+    Info (20315): Note that the router may use short wires to implement long connections at higher delay
+Info (170239): Router is attempting to preserve 0.03 percent of routes from an earlier compilation, a user specified Routing Constraints File, or internal routing requirements.
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (11888): Total time spent on timing analysis during Routing is 1.94 seconds.
+Info: Following instance found in the design -  u0|rst_controller|*
+Info: Following instance found in the design -  u0|rst_controller_001|*
+Info: Following instance found in the design -  u0|rst_controller|*
+Info: Following instance found in the design -  u0|rst_controller_001|*
+Info: Following instance found in the design -  
+Info (16607): Fitter routing operations ending: elapsed time is 00:02:13
+
+
++----------------------------------------------------------------+
+; Estimated Delay Added for Hold Timing Summary                  ;
++---------------------+----------------------+-------------------+
+; Source Clock(s)     ; Destination Clock(s) ; Delay Added in ns ;
++---------------------+----------------------+-------------------+
+; clk                 ; clk                  ; 222.5             ;
+; altera_reserved_tck ; clk                  ; 6.9               ;
+; clk                 ; altera_reserved_tck  ; 5.3               ;
++---------------------+----------------------+-------------------+
+Note: For more information on problematic transfers, consider running the Fitter again with the Optimize hold timing option (Settings Menu) turned off.
+This will disable optimization of problematic paths and expose them for further analysis using the Timing Analyzer.
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Estimated Delay Added for Hold Timing Details                                                                                                                                                                                                                                                                          ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------+-------------------+
+; Source Register                                                                                                                                         ; Destination Register                                                                                                                     ; Delay Added in ns ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------+-------------------+
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|W_stage_inst|W_exe_result[27]                                                                      ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_rs1_gpr_val[27]                                                      ; 0.439             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_d_expn_type[1]                                                                      ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_e_expn_type[1]                                                     ; 0.409             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][20]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[20]                                                              ; 0.395             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][20]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[20]                                                              ; 0.395             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][17]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[17]                                                              ; 0.385             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][17]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[17]                                                              ; 0.385             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][19]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[19]                                                              ; 0.383             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][19]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[19]                                                              ; 0.383             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][18]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[18]                                                              ; 0.381             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][18]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[18]                                                              ; 0.381             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~100                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[4]                                                        ; 0.371             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[4]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[4]  ; 0.371             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[15]                              ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[15]          ; 0.365             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[25]                              ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[25]          ; 0.363             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[3]                               ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[3]           ; 0.359             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[3]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[3]  ; 0.359             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[5]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[5]  ; 0.357             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|reg_file_inst|reg_file_b|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|ram_block2a6~reg0 ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_rs2_gpr_val[6]                                                       ; 0.353             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~108                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[12]                                                       ; 0.350             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[24]                              ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[24]          ; 0.348             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][22]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[22]                                                              ; 0.345             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][22]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[22]                                                              ; 0.345             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][21]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[13]                                                              ; 0.336             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][21]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[13]                                                              ; 0.336             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][16]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[8]                                                               ; 0.331             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][16]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[8]                                                               ; 0.331             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~45                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[13]                                                       ; 0.328             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~67                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[3]                                                        ; 0.327             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~109                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[13]                                                       ; 0.326             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~4                                                              ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[4]                                                        ; 0.321             ;
+; u0|mm_interconnect_0|cpu_instruction_manager_agent|araddr_q0[17]                                                                                        ; u0|mm_interconnect_0|cpu_instruction_manager_rd_limiter|last_dest_id[1]                                                                  ; 0.317             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[9]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[9]  ; 0.317             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[6]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[6]  ; 0.316             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~77                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[13]                                                       ; 0.315             ;
+; u0|mm_interconnect_0|cpu_instruction_manager_agent|araddr_q0[18]                                                                                        ; u0|mm_interconnect_0|cpu_instruction_manager_rd_limiter|last_dest_id[1]                                                                  ; 0.314             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][9]                                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[9]                                                               ; 0.314             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][9]                                                                                      ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[9]                                                               ; 0.314             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~36                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[4]                                                        ; 0.314             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~35                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[3]                                                        ; 0.313             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~68                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[4]                                                        ; 0.313             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[1]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[1]  ; 0.312             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~99                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[3]                                                        ; 0.312             ;
+; u0|mm_interconnect_0|cpu_instruction_manager_agent|araddr_q0[19]                                                                                        ; u0|mm_interconnect_0|cpu_instruction_manager_rd_limiter|last_dest_id[1]                                                                  ; 0.311             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][13]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[13]                                                              ; 0.302             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][13]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[13]                                                              ; 0.302             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_d_expn_type[0]                                                                      ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_e_expn_type[0]                                                     ; 0.300             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~106                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[10]                                                       ; 0.299             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[2]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[2]  ; 0.297             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][14]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[14]                                                              ; 0.296             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][14]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[14]                                                              ; 0.296             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][1]                                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[1]                                                               ; 0.296             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][1]                                                                                      ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[1]                                                               ; 0.296             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~66                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[2]                                                        ; 0.294             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[25]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[25] ; 0.293             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~70                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_jalr_instr                                                           ; 0.292             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~13                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[13]                                                       ; 0.290             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[8]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[8]  ; 0.289             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[12]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[12] ; 0.286             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~44                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[12]                                                       ; 0.285             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~39                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[7]                                                        ; 0.283             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][12]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[12]                                                              ; 0.283             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][12]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[12]                                                              ; 0.283             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~97                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[1]                                                        ; 0.283             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~33                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[1]                                                        ; 0.283             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~76                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[12]                                                       ; 0.281             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~103                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[7]                                                        ; 0.281             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[10]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[10] ; 0.280             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~71                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[7]                                                        ; 0.280             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~34                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[2]                                                        ; 0.278             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[0]                      ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[0]  ; 0.277             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[29]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[29] ; 0.276             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~111                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[15]                                                       ; 0.276             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|cmd_buf[0][5]                                                                                                    ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|cmdbuf_instr[5]                                                                                   ; 0.275             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[13]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[13] ; 0.274             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~3                                                              ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[3]                                                        ; 0.272             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~98                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[2]                                                        ; 0.272             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[11]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[11] ; 0.269             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[15]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[15] ; 0.269             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~32                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[0]                                                        ; 0.269             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_e_expn_type[1]                                                                    ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_expn_type[1]                                                                      ; 0.268             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|csr_address[6]                                                                                                   ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|autoexec_cmd_nxt~5_ERTM1                                                                          ; 0.266             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~38                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_jalr_instr                                                           ; 0.266             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~65                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[1]                                                        ; 0.265             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~102                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_jalr_instr                                                           ; 0.262             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|csr_address[7]                                                                                                   ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|autoexec_cmd_nxt~5_ERTM1                                                                          ; 0.259             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~2                                                              ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[2]                                                        ; 0.258             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[26]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[26] ; 0.251             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~12                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[12]                                                       ; 0.250             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~6                                                              ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_jalr_instr                                                           ; 0.249             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|csr_address[8]                                                                                                   ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|autoexec_cmd_nxt~5_ERTM1                                                                          ; 0.246             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~101                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[5]                                                        ; 0.244             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~7                                                              ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[7]                                                        ; 0.243             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~10                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[10]                                                       ; 0.240             ;
+; u0|mm_interconnect_0|jtag_uart_avalon_jtag_slave_agent_rdata_fifo|mem[0][10]                                                                            ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[10]                                                              ; 0.239             ;
+; u0|mm_interconnect_0|cpu_timer_sw_agent_agent_rdata_fifo|mem[0][10]                                                                                     ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|lsu_inst|load_data[10]                                                              ; 0.239             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~37                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[5]                                                        ; 0.238             ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|prefetch_inst|buffer_inst|queue_mem~42                                                             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[10]                                                       ; 0.237             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[7]                               ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[39]          ; 0.233             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[23]                              ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|dbg_rom_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[55]          ; 0.228             ;
+; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|datain_reg[24]                     ; u0|cpu|intel_niosv_m_0|dbg_mod|dm_inst|niosv_dm_csr_mem_inst|ram_no_ecc.data_ram|auto_generated|altera_syncram_impl1|portadatain_reg[24] ; 0.228             ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------+-------------------+
+Note: This table only shows the top 100 path(s) that have the largest delay added for hold.
+
+
+--------------------------------------
+; Global Router Wire Utilization Map ;
+--------------------------------------
+This report is unavailable in plain text report export.
+
+
++-------------------------------------------------------------------------------+
+; Peak Wire Demand Summary                                                      ;
++-----------------+-----------+-----------------------------------+-------------+
+; Wire            ; Direction ; Grid [(Xmin, Ymin), (Xmax, Ymax)] ; Peak Demand ;
++-----------------+-----------+-----------------------------------+-------------+
+; short           ; right     ; [(104, 112), (111, 119)]          ; 17.949 %    ;
+; short           ; left      ; [(112, 112), (119, 119)]          ; 10.657 %    ;
+; short           ; up        ; [(104, 112), (111, 119)]          ; 31.163 %    ;
+; short           ; down      ; [(112, 120), (119, 127)]          ; 34.339 %    ;
+; long high speed ; right     ; [(96, 112), (103, 119)]           ; 67.188 %    ;
+; long high speed ; left      ; [(112, 104), (119, 111)]          ; 27.679 %    ;
+; long high speed ; up        ; [(104, 104), (111, 111)]          ; 9.375 %     ;
+; long high speed ; down      ; [(24, 336), (31, 343)]            ; 1.563 %     ;
++-----------------+-----------+-----------------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Peak Wire Demand Details                                                                                                                                                                           ;
++-----------------+-----------+-----------------------------------+-------------+--------------------------------------------------------------------------------------------------------------------+
+; Wire            ; Direction ; Grid [(Xmin, Ymin), (Xmax, Ymax)] ; Peak Demand ; Net Names                                                                                                          ;
++-----------------+-----------+-----------------------------------+-------------+--------------------------------------------------------------------------------------------------------------------+
+; short           ; right     ; [(104, 112), (111, 119)]          ; 17.949 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_100~3                                                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i12~1                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_rs1_gpr_val[0]~4                                            ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[3]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_rs1_gpr_val[0]~0                                            ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[1]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[2]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[0]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_rs2_gpr_val[0]~4xsyn                                        ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_rs2_gpr_val[0]~0                                            ;
+; short           ; right     ; [(104, 112), (111, 119)]          ; 17.949 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[2]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[0]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[7]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[3]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[5]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[1]                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_100~3                                                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i12~1                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_rs1_gpr_val[0]~4                                            ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s2[3]                                      ;
+; short           ; left      ; [(112, 112), (119, 119)]          ; 10.657 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_132~26                                                                     ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_132~28                                                                     ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_132~29                                                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_result[0]~1                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_result[0]~51                               ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[27]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[31]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[12]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[16]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[30]                                     ;
+; short           ; left      ; [(112, 112), (119, 119)]          ; 10.657 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_exe_result[5]                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_exe_result[6]                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[25]                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[24]                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_result[0]~51                               ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[27]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[4]                                            ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[12]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[16]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[12]                                           ;
+; short           ; up        ; [(104, 112), (111, 119)]          ; 31.163 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_84~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i12~1                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[2]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[0]                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|rsp_mux|Select_0~4xsyn_9                                                                      ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~74         ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|instr_decoder_inst|Mux_87~3xsyn                  ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_result[0]~4                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_write~0xsyn                                                 ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_instr_valid                                    ;
+; short           ; up        ; [(104, 112), (111, 119)]          ; 31.163 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_84~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[15]                                     ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[2]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[0]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[7]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[6]                                      ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i12~1                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_word[16]                                 ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~74         ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|instr_decoder_inst|Mux_87~3xsyn                  ;
+; short           ; down      ; [(112, 120), (119, 127)]          ; 34.339 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_94~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_93~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_92~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_91~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_90~2                                                                       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_set                                                         ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_clr                                                         ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_expn_update                                                 ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i73~0                                           ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_read                                                        ;
+; short           ; down      ; [(112, 120), (119, 127)]          ; 34.339 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_94~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_93~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_92~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_91~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|Select_90~2                                                                       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_exe_result[5]                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|M0_exe_result[6]                                ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_expn_update                                                 ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_set                                                         ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|C_clr                                                         ;
+; long high speed ; right     ; [(96, 112), (103, 119)]           ; 67.188 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[3]       ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[1]       ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[2]       ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[0]       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|reduce_nor_35                                                 ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|saved_grant[0]                                                                    ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|reduce_nor_39                                                 ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~67         ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~68         ;
+;     --          ;           ;                                   ;             ; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~69         ;
+; long high speed ; right     ; [(96, 112), (103, 119)]           ; 67.188 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|conf_reset                                 ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_002|saved_grant[0]                                                                    ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_001|Select_94~2                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cmd_mux_001|Select_94~1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|router_003|reduce_nor_1                                                                       ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_pc[26]                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_pc[16]                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_pc[30]                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_pc[28]                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|D_stage_inst|D_instr_pc[29]                                   ;
+; long high speed ; left      ; [(112, 104), (119, 111)]          ; 27.679 %    ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|jtag_uart|altera_avalon_jtag_uart_inst|jtag_uart_altera_avalon_jtag_uart_1924_wbag3pq_alt_jtag_atlantic|t_ena   ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|rsp_mux_001|Select_101~0                                                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|rsp_mux_001|Select_109~1                                                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~16                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~8                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~18                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~12                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~13                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~19                                      ;
+;     --          ;           ;                                   ;             ; u0|jtag_uart|altera_avalon_jtag_uart_inst|jtag_uart_altera_avalon_jtag_uart_1924_wbag3pq_alt_jtag_atlantic|t_pause ;
+; long high speed ; left      ; [(112, 104), (119, 111)]          ; 27.679 %    ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~15                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|rsp_mux_001|Select_101~0                                                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|rsp_mux_001|Select_109~1                                                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~16                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~8                                       ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~18                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~12                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~13                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~19                                      ;
+;     --          ;           ;                                   ;             ; u0|mm_interconnect_0|cpu_dm_agent_agent_rdata_fifo|internal_out_payload[0]~11                                      ;
+; long high speed ; up        ; [(104, 104), (111, 111)]          ; 9.375 %     ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[27]                                           ;
+; long high speed ; up        ; [(104, 104), (111, 111)]          ; 9.375 %     ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|csr_inst|tdata2[27]                                           ;
+; long high speed ; down      ; [(24, 336), (31, 343)]            ; 1.563 %     ;    High Routing Fan-Out                                                                                            ;
+;     --          ;           ;                                   ;             ; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|conf_reset                                 ;
+; long high speed ; down      ; [(24, 336), (31, 343)]            ; 1.563 %     ;    Long Distance                                                                                                   ;
+;     --          ;           ;                                   ;             ; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|conf_reset                                 ;
++-----------------+-----------+-----------------------------------+-------------+--------------------------------------------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------+
+; Peak Total Grid Crossings                                                                                                           ;
++--------------------------------------------------------------------------------------------------------------+----------------------+
+; Net Name                                                                                                     ; Total Grid Crossings ;
++--------------------------------------------------------------------------------------------------------------+----------------------+
+; auto_fab_0|alt_sld_fab_0|alt_sld_fab_0|configresetfabric|conf_reset_src|conf_reset                           ; 48                   ;
+; u0|rst_controller|r_sync_rst                                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_84~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_85~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_86~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_87~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_88~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_89~1                                                                 ; 15                   ;
+; u0|mm_interconnect_0|ram_s1_agent|m0_write~2                                                                 ; 15                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_90~2                                                                 ; 12                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_91~1                                                                 ; 12                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_92~1                                                                 ; 12                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_93~1                                                                 ; 12                   ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_94~1                                                                 ; 12                   ;
+; u0|rst_controller|r_early_rst                                                                                ; 11                   ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[3] ; 8                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[1] ; 8                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~80   ; 8                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~76   ; 8                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~72   ; 8                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~66   ; 8                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[10]                                                     ; 7                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[1]                                ; 7                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[3]                                ; 7                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[0]                                ; 7                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_op[2]                                ; 7                    ;
+; u0|rst_controller_001|alt_rst_sync_uq1|altera_reset_synchronizer_int_chain_out                               ; 7                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~68   ; 7                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[2] ; 6                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|address_reg_a[0] ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[2]                                                      ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[9]                                                      ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[8]                                                      ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[12]                                                     ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[13]                                                     ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[11]                                                     ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[15]                                                     ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[3]                                                      ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[5]                                                      ; 6                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[4]                                                      ; 6                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|E_stage_inst|E_exe_s1[6]                                ; 6                    ;
+; u0|mm_interconnect_0|cmd_mux_002|Select_100~4                                                                ; 6                    ;
+; u0|ram|altera_avalon_onchip_memory2_inst|the_altsyncram|auto_generated|altera_syncram_impl1|decode3|rtl~81   ; 6                    ;
+; u0|cpu|intel_niosv_m_0|hart|m_core.niosv_m_full_inst|M0_stage_inst|i85~0                                     ; 5                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[6]                                                      ; 5                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[0]                                                      ; 5                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[7]                                                      ; 5                    ;
+; u0|mm_interconnect_0|cmd_mux_002|saved_grant[0]                                                              ; 5                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[1]                                                      ; 5                    ;
+; u0|mm_interconnect_0|cpu_data_manager_agent|wdata_q0[26]                                                     ; 5                    ;
++--------------------------------------------------------------------------------------------------------------+----------------------+
+
+
+--------------------------------------------
+; Global Router Congestion Hotspot Summary ;
+--------------------------------------------
+No congestion hotspots found where global router short wire usage exceeded 100%.
+If the design is hard to route, use other techniques to analyze congestion. Refer to the Estimated Delay Added for Hold Timing section in the Fitter report and routing utilization in the Chip Planner.
+
+

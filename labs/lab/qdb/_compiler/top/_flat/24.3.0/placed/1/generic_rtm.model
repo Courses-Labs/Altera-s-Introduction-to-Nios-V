@@ -1,0 +1,7 @@
+{
+	"type" : "generic_rtm",
+	"trait" : "cache",
+	"temp_payload_path" : "",
+	"signature" : "b266ae2ad465124c4a66f627da61509d",
+	"bak" : false
+}

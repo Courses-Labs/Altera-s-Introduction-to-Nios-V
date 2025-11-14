@@ -1,0 +1,12 @@
+22 serialization::archive 19 0 1 0 0 12 0 0 0 22 alt_sld_fab_0.sopcinfo 0 0 10 text_model 0 0 0 1 1 
+ 24 clock_config_ip.sopcinfo 10 text_model 0 1 1 
+ 20 issp_out_ip.sopcinfo 10 text_model 0 1 1 
+ 12 sys.sopcinfo 10 text_model 0 1 1 
+ 21 sys_clock_in.sopcinfo 10 text_model 0 1 1 
+ 24 sys_custom_pe_0.sopcinfo 10 text_model 0 1 1 
+ 26 sys_custom_pe_1_0.sopcinfo 10 text_model 0 1 1 
+ 28 sys_intel_niosv_g_0.sopcinfo 10 text_model 0 1 1 
+ 24 sys_jtag_uart_0.sopcinfo 10 text_model 0 1 1 
+ 29 sys_onchip_memory2_0.sopcinfo 10 text_model 0 1 1 
+ 21 sys_reset_in.sopcinfo 10 text_model 0 1 1 
+ 35 sys_s10_user_rst_clkgate_0.sopcinfo 10 text_model 0 1 1 

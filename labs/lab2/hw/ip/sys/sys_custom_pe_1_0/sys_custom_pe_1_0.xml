@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2025.04.10.17:57:17"
+ outputDirectory="H:/NiosV/inios-lab-24-3-v1/lab2/hw/ip/sys/sys_custom_pe_1_0/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Stratix 10"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="1SG280HU2F50E2VG"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="2"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="Intel Stratix 10 GX FPGA Development Kit DK-DEV-1SGX-H-A"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface
+     name="niosv_custom_instruction_subordinate"
+     kind="niosv_custom_instruction"
+     start="0">
+   <port name="alu_result" direction="input" role="alu_result" width="32" />
+   <port name="clk" direction="input" role="clk" width="1" />
+   <port name="ctrl" direction="input" role="ctrl" width="32" />
+   <port name="data0" direction="input" role="data0" width="32" />
+   <port name="data1" direction="input" role="data1" width="32" />
+   <port name="done" direction="output" role="done" width="1" />
+   <port name="enable" direction="input" role="enable" width="1" />
+   <port name="reset" direction="input" role="reset" width="1" />
+   <port name="result" direction="output" role="result" width="32" />
+  </interface>
+ </perimeter>
+ <entity kind="sys_custom_pe_1_0" version="1.0" name="sys_custom_pe_1_0">
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="1SG280HU2F50E2VG" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Stratix 10" />
+  <parameter
+     name="AUTO_BOARD"
+     value="Intel Stratix 10 GX FPGA Development Kit DK-DEV-1SGX-H-A" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="2" />
+  <generatedFiles>
+   <file
+       path="H:\NiosV\inios-lab-24-3-v1\lab2\hw\ip\sys\sys_custom_pe_1_0\synth\sys_custom_pe_1_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="H:\NiosV\inios-lab-24-3-v1\lab2\hw\ip\sys\sys_custom_pe_1_0\synth\sys_custom_pe_1_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file path="H:/NiosV/inios-lab-24-3-v1/lab2/hw/ip/sys/sys_custom_pe_1_0.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file path="H:/NiosV/inios-lab-24-3-v1/lab2/hw/ip/sys/custom_pe_1_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="sys_custom_pe_1_0">"Generating: sys_custom_pe_1_0"</message>
+   <message level="Info" culprit="sys_custom_pe_1_0">"Generating: custom_pe_bsc"</message>
+  </messages>
+ </entity>
+ <entity kind="custom_pe_1" version="1.0" name="custom_pe_bsc">
+  <generatedFiles>
+   <file
+       path="H:\NiosV\inios-lab-24-3-v1\lab2\hw\ip\sys\sys_custom_pe_1_0\custom_pe_1_10\synth\custom_pe.sv"
+       attributes="TOP_LEVEL_FILE" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="H:\NiosV\inios-lab-24-3-v1\lab2\hw\ip\sys\sys_custom_pe_1_0\custom_pe_1_10\synth\custom_pe.sv"
+       attributes="TOP_LEVEL_FILE" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file path="H:/NiosV/inios-lab-24-3-v1/lab2/hw/ip/sys/custom_pe_1_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="sys_custom_pe_1_0" as="sys_custom_pe_1_0" />
+  <messages>
+   <message level="Info" culprit="sys_custom_pe_1_0">"Generating: custom_pe_bsc"</message>
+  </messages>
+ </entity>
+</deploy>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simPackage>
+ <file
+   path="altera_in_system_sources_probes_1921/sim/altsource_probe.v"
+   type="VERILOG"
+   library="altera_in_system_sources_probes_1921" />
+ <file
+   path="sim/issp_out_ip.v"
+   type="VERILOG"
+   library="issp_out_ip"
+   hasInlineConfiguration="true" />
+ <topLevel name="issp_out_ip.issp_out_ip" />
+ <deviceFamily name="stratix10" />
+ <device name="1SG280HU2F50E2VG" />
+</simPackage>

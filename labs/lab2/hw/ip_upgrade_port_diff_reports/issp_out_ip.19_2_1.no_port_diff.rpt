@@ -1,0 +1,23 @@
+IP Ports Diff Report for issp_out_ip
+Fri Aug 18 11:02:33 2023
+Quartus Prime Version 23.1.0 Build 115 03/30/2023 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. IP Information
+
+
+
++----------------------------------------------------------------------------------------------------+
+; IP Information                                                                                     ;
++----------------------+-----------------------------------------------------------------------------+
+; IP Variation Name    ; issp_out_ip                                                                 ;
+; Prior Version        ; 19.2.1                                                                      ;
+; New Version          ; 19.2.1                                                                      ;
+; New File             ; H:/lab2/niosv_custom_instruction_project/hw/issp_out_ip/synth/issp_out_ip.v ;
+; Has Port Differences ; No                                                                          ;
++----------------------+-----------------------------------------------------------------------------+
+
+

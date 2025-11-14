@@ -1,0 +1,23 @@
+IP Ports Diff Report for sys_onchip_memory2_0
+Fri Aug 18 11:02:33 2023
+Quartus Prime Version 23.1.0 Build 115 03/30/2023 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. IP Information
+
+
+
++-----------------------------------------------------------------------------------------------------------------------------+
+; IP Information                                                                                                              ;
++----------------------+------------------------------------------------------------------------------------------------------+
+; IP Variation Name    ; sys_onchip_memory2_0                                                                                 ;
+; Prior Version        ; 19.3.7                                                                                               ;
+; New Version          ; 19.3.7                                                                                               ;
+; New File             ; H:/lab2/niosv_custom_instruction_project/hw/ip/sys/sys_onchip_memory2_0/synth/sys_onchip_memory2_0.v ;
+; Has Port Differences ; No                                                                                                   ;
++----------------------+------------------------------------------------------------------------------------------------------+
+
+

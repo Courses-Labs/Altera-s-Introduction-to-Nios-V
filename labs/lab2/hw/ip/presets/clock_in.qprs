@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ip>
+ <presets version="12.1">
+  <preset
+     name="clock_in"
+     kind="altera_clock_bridge"
+     version="ALL"
+     description=""
+     board="Intel Agilex 7 F-Series FPGA Development Kit DK-DEV-AGF014EA"
+     preset_category="Presets">
+   <parameter name="EXPLICIT_CLOCK_RATE" value="50000000" />
+   <parameter name="NUM_CLOCK_OUTPUTS" value="1" />
+  </preset>
+ </presets>
+</ip>

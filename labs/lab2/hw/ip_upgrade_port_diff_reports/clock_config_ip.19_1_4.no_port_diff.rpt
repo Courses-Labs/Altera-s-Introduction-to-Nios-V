@@ -1,0 +1,23 @@
+IP Ports Diff Report for clock_config_ip
+Sun Mar  9 21:46:04 2025
+Quartus Prime Version 24.3.0 Build 212 11/18/2024 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. IP Information
+
+
+
++-----------------------------------------------------------------------------------+
+; IP Information                                                                    ;
++----------------------+------------------------------------------------------------+
+; IP Variation Name    ; clock_config_ip                                            ;
+; Prior Version        ; 19.1.2                                                     ;
+; New Version          ; 19.1.4                                                     ;
+; New File             ; H:/labtest/lab2/hw/clock_config_ip/synth/clock_config_ip.v ;
+; Has Port Differences ; No                                                         ;
++----------------------+------------------------------------------------------------+
+
+

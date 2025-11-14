@@ -1,0 +1,44 @@
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TOOL_VERSION "24.3"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TOOL_VENDOR_NAME "Intel Corporation"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TOP_LEVEL_COMPONENT_NAME "altera_s10_configuration_clock"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name OCS_IP_FILE [file join $::quartus(qip_path) "../clock_config_ip.ip"]
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name OCS_IP_TYPE "altera_s10_configuration_clock"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name OCS_IP_VERSION "19.1.4"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name OCS_IP_HASH "jrql6bq"
+set_global_assignment -library "clock_config_ip" -name SOPCINFO_FILE [file join $::quartus(qip_path) "clock_config_ip.sopcinfo"]
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name SLD_INFO "QSYS_NAME clock_config_ip HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "clock_config_ip" -name MISC_FILE [file join $::quartus(qip_path) "clock_config_ip.cmp"]
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_TARGETED_DEVICE_FAMILY "Stratix 10"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_GENERATED_DEVICE_FAMILY "{Stratix 10}"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "clock_config_ip" -name MISC_FILE [file join $::quartus(qip_path) "../clock_config_ip.ip"]
+
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_NAME "YWx0ZXJhX3MxMF9jb25maWd1cmF0aW9uX2Nsb2Nr"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_DISPLAY_NAME "Q29uZmlndXJhdGlvbiBDbG9jayBJbnRlbCBGUEdBIElQ"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_AUTHOR "SW50ZWwgQ29ycG9yYXRpb24="
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_VERSION "MTkuMS40"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_DESCRIPTION "SW50ZXJuYWwgT3NjaWxsYXRvciBwcm92aWRlcyBpbnRlcm5hbCBjbG9jayBzb3VyY2UgZm9yIGRlYnVnZ2luZyBwdXJwb3NlLg=="
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_COMPONENT_GROUP "QmFzaWMgRnVuY3Rpb25zL0NvbmZpZ3VyYXRpb24gYW5kIFByb2dyYW1taW5n"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_NAME "Y2xvY2tfY29uZmlnX2lw"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_AUTHOR "SW50ZWwgQ29ycG9yYXRpb24="
+set_global_assignment -entity "clock_config_ip" -library "clock_config_ip" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "altera_s10_configuration_clock_1914" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_s10_configuration_clock_1914/synth/altera_s10_configuration_clock.v"]
+set_instance_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name SDC_ENTITY_FILE [file join $::quartus(qip_path) "altera_s10_configuration_clock_1914/synth/altera_s10_configuration_clock.sdc"] -no_sdc_promotion  -no_auto_inst_discovery 
+set_global_assignment -library "clock_config_ip" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/clock_config_ip.v"]
+
+
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_TOOL_NAME "altera_s10_configuration_clock"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_TOOL_VERSION "19.1.4"
+set_global_assignment -entity "altera_s10_configuration_clock" -library "altera_s10_configuration_clock_1914" -name IP_TOOL_ENV "QsysPrimePro"
+

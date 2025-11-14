@@ -1,0 +1,21 @@
+bsp/CMakeFiles/hal2_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj: \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/src/intel_fpga_platform_api_niosv.c \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/intel_fpga_platform_api.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/intel_fpga_platform_api_niosv.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/system.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/linker.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdarg.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdbool.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/intel_fpga_api_cmn_msg.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stdint.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/stdint.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_intsup.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_stdint.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/intel_fpga_platform.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/intel_fpga_platform_niosv.h \
+ H:/intelFPGA_pro/24.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/intel_fpga_api_cmn_dfl.h \
+ H:/NiosV/inios-lab-24-3-v1/lab/software/bsp/HAL/inc/sys/intel_fpga_api_cmn_inf.h

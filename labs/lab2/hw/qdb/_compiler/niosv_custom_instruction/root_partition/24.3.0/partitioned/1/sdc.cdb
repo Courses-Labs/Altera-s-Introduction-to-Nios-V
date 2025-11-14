@@ -1,0 +1,441 @@
+22 serialization::archive 19 0 0 0 0 5 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 0 0 7 0 0 0 9 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 15 clock_config_ip 35 altera_s10_configuration_clock_1914 5 synth 34 altera_s10_configuration_clock.sdc 986 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# The clock output is 250MHz
+if {[get_collection_size [get_clocks altera_int_osc_clk -nowarn]] == 0} {
+  	create_clock -name altera_int_osc_clk -period 4.000 [get_nodes {*|intosc|oscillator_dut~oscillator_clock}]
+} 11 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 2 ip 3 sys 19 sys_intel_niosv_g_0 28 altera_reset_controller_1924 5 synth 27 altera_reset_controller.sdc 2326 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# +---------------------------------------------------
+# | Cut the async clear paths
+# +---------------------------------------------------
+set aclr_counter 0
+set clrn_counter 0
+
+if {[get_current_instance] == ""} {set hpath ""} else {set hpath "[get_current_instance]|*"} 
+post_message -type info "Following instance found in the design -  $hpath"
+
+set aclr_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+set clrn_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+set num_sync_stage [get_registers -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[*]]
+set num_sync_count [get_collection_size $num_sync_stage]   
+set aclr_counter [get_collection_size $aclr_collection]
+set clrn_counter [get_collection_size $clrn_collection]
+
+if {$aclr_counter == 0 &&  $clrn_counter == 0 && $num_sync_count > 0} {
+    set_max_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] 100
+    set_min_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] -100
+}
+
+if {$aclr_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+}
+
+if {$clrn_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+}
+ 11 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 2 ip 3 sys 19 sys_intel_niosv_g_0 23 intel_niosv_dbg_mod_210 5 synth 44 altera_avalon_st_handshake_clock_crosser.sdc 10166 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# (C) 2001-2020 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# (C) 2001-2020 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# (C) 2001-2018 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+#------------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# Altera timing constraints for Avalon clock domain crossing (CDC) paths.
+# The purpose of these constraints is to remove the false paths and replace with timing bounded 
+# requirements for compilation.
+#
+# ***Important note *** 
+#
+# The clocks involved in this transfer must be kept synchronous and no false path
+# should be set on these paths for these constraints to apply correctly.
+# -----------------------------------------------------------------------------
+
+set crosser_entity "altera_avalon_st_clock_crosser:"
+set_max_delay -from [get_registers *${crosser_entity}*|in_data_buffer* ] -to [get_registers *${crosser_entity}*|out_data_buffer* ] 100
+set_min_delay -from [get_registers *${crosser_entity}*|in_data_buffer* ] -to [get_registers *${crosser_entity}*|out_data_buffer* ] -100
+
+set sync_entity "altera_avalon_st_clock_crosser:*|altera_std_synchronizer_nocut:"
+set_max_delay -from [get_registers *${crosser_entity}* ] -to [get_registers *${sync_entity}*|din_s1 ] 100
+set_min_delay -from [get_registers *${crosser_entity}* ] -to [get_registers *${sync_entity}*|din_s1 ] -100
+
+foreach_in_collection list_of_out_data_buffers [get_registers *${crosser_entity}*|out_data_buffer* ] {
+   set regname [get_register_info -name $list_of_out_data_buffers]
+   set sync_path [ regsub "(.*)(out_data_buffer)(.*)" $regname "\\1" ]
+   set input_data_buffer ""
+   append input_data_buffer $sync_path "in_data_buffer*"
+   set output_data_buffer ""
+   append output_data_buffer $sync_path "out_data_buffer*"
+ 
+    if { $::quartus(nameofexecutable) ne "quartus_syn" && $::quartus(nameofexecutable) ne "quartus_map" } { 
+        set_net_delay -from [get_registers $input_data_buffer ] -to [get_registers $output_data_buffer] -max -get_value_from_clock_period dst_clock_period -value_multiplier 0.8
+    }
+   set_max_skew  -from [get_registers $input_data_buffer ] -to [get_registers $output_data_buffer] -get_skew_value_from_clock_period src_clock_period -skew_value_multiplier 0.8 -nowarn 
+}
+
+foreach_in_collection list_in_data_toggle [ get_registers *${crosser_entity}*|in_data_toggle ] { 
+   set in_flop [ get_register_info -name $list_in_data_toggle ] 
+   # replace last occurence of string
+   set in_sync_path [ regsub "(.*)(in_data_toggle)" $in_flop "\\1" ]
+   set in_to_out_din_s1 ""
+   set in_to_out_sync_din_s1 [ get_registers -nowarn [ append in_to_out_din_s1 $in_sync_path "in_to_out_synchronizer|din_s1" ] ]
+   set in_data_toggle ""
+   set in_data_toggle_with_path [ get_registers -nowarn [ append in_data_toggle $in_sync_path "in_data_toggle" ] ]
+   
+   # check for the presence of din_s1 and set the net_delay after that
+   if { [ expr { [ llength [ query_collection -report -all $in_to_out_sync_din_s1 ] ] > 0 } ] } {
+		if { $::quartus(nameofexecutable) ne "quartus_syn" && $::quartus(nameofexecutable) ne "quartus_map" } {
+			set_net_delay -from  $in_data_toggle_with_path -to $in_to_out_sync_din_s1 -max -get_value_from_clock_period dst_clock_period -value_multiplier 0.8  
+		}
+      set_max_skew  -from  $in_data_toggle_with_path -to $in_to_out_sync_din_s1 -get_skew_value_from_clock_period src_clock_period -skew_value_multiplier 0.8  -nowarn
+   }
+} 
+
+foreach_in_collection list_out_data_toggle_flopped_n [ get_registers *${crosser_entity}*|out_data_toggle_flopped_n ] { 
+   set out_flop [ get_register_info -name $list_out_data_toggle_flopped_n ] 
+   # replace last occurence of string
+   set out_sync_path [ regsub "(.*)(out_data_toggle_flopped_n)" $out_flop "\\1" ]
+   set out_to_in_din_s1 ""
+   set out_to_in_sync_din_s1 [ get_registers -nowarn [ append out_to_in_din_s1 $out_sync_path "out_to_in_synchronizer|din_s1" ] ]
+   set out_data_toggle ""
+   set out_data_toggle_with_path [ get_registers -nowarn [ append out_data_toggle $out_sync_path "out_data_toggle_flopped_n" ] ]
+
+   # check for the presence of din_s1 and set the net_delay after that
+   if { [ expr { [ llength [ query_collection -report -all $out_to_in_sync_din_s1 ] ]  > 0 } ] } { 
+		if { $::quartus(nameofexecutable) ne "quartus_syn" && $::quartus(nameofexecutable) ne "quartus_map" } {
+			set_net_delay -from $out_data_toggle_with_path -to $out_to_in_sync_din_s1 -max -get_value_from_clock_period dst_clock_period -value_multiplier 0.8  
+		}
+      set_max_skew  -from $out_data_toggle_with_path -to $out_to_in_sync_din_s1 -get_skew_value_from_clock_period src_clock_period -skew_value_multiplier 0.8  -nowarn
+   }
+} 
+
+set aclr_collection_in [get_pins -compatibility_mode -nocase -nowarn *|alt_rst_req_sync_in_rst|altera_reset_synchronizer_int_chain*|aclr]
+set clrn_collection_in [get_pins -compatibility_mode -nocase -nowarn *|alt_rst_req_sync_in_rst|altera_reset_synchronizer_int_chain*|clrn]
+set aclr_counter_in [get_collection_size $aclr_collection_in]
+set clrn_counter_in [get_collection_size $clrn_collection_in]
+
+if {$aclr_counter_in > 0} {
+set_false_path -to [get_pins -compatibility_mode -nocase *|alt_rst_req_sync_in_rst|altera_reset_synchronizer_int_chain*|aclr]
+}
+
+if {$clrn_counter_in > 0} {
+set_false_path -to [get_pins -compatibility_mode -nocase *|alt_rst_req_sync_in_rst|altera_reset_synchronizer_int_chain*|clrn]
+}
+
+
+set aclr_collection_out [get_pins -compatibility_mode -nocase -nowarn *|alt_rst_req_sync_out_rst|altera_reset_synchronizer_int_chain*|aclr]
+set clrn_collection_out [get_pins -compatibility_mode -nocase -nowarn *|alt_rst_req_sync_out_rst|altera_reset_synchronizer_int_chain*|clrn]
+set aclr_counter_out [get_collection_size $aclr_collection_out]
+set clrn_counter_out [get_collection_size $clrn_collection_out]
+
+if {$aclr_counter_out > 0} {
+set_false_path -to [get_pins -compatibility_mode -nocase *|alt_rst_req_sync_out_rst|altera_reset_synchronizer_int_chain*|aclr]
+}
+
+if {$clrn_counter_out > 0} {
+set_false_path -to [get_pins -compatibility_mode -nocase *|alt_rst_req_sync_out_rst|altera_reset_synchronizer_int_chain*|clrn]
+}
+
+
+
+
+
+# -----------------------------------------------------------------------------
+# This procedure constrains the skew between the token and data bits, and should
+# be called from the top level SDC, once per instance of the clock crosser.
+#
+# The hierarchy path to the handshake clock crosser instance is required as an 
+# argument.
+#
+# In practice, the token and data bits tend to be placed close together, making
+# excessive skew less of an issue.
+# -----------------------------------------------------------------------------
+proc constrain_alt_handshake_clock_crosser_skew { path } {
+
+    set in_regs  [ get_registers $path|*clock_xer|in_data_buffer* ] 
+    set out_regs [ get_registers $path|*clock_xer|out_data_buffer* ] 
+
+    set in_regs [ add_to_collection $in_regs  [ get_registers $path|*clock_xer|in_data_toggle ] ]
+    set out_regs [ add_to_collection $out_regs [ get_registers $path|*clock_xer|in_to_out_synchronizer|din_s1 ] ]
+
+    set_max_skew -from $in_regs -to $out_regs -get_skew_value_from_clock_period dst_clock_period -skew_value_multiplier 0.8
+}
+
+ 11 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 2 ip 3 sys 19 sys_intel_niosv_g_0 23 intel_niosv_dbg_mod_210 5 synth 27 altera_reset_controller.sdc 2326 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# +---------------------------------------------------
+# | Cut the async clear paths
+# +---------------------------------------------------
+set aclr_counter 0
+set clrn_counter 0
+
+if {[get_current_instance] == ""} {set hpath ""} else {set hpath "[get_current_instance]|*"} 
+post_message -type info "Following instance found in the design -  $hpath"
+
+set aclr_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+set clrn_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+set num_sync_stage [get_registers -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[*]]
+set num_sync_count [get_collection_size $num_sync_stage]   
+set aclr_counter [get_collection_size $aclr_collection]
+set clrn_counter [get_collection_size $clrn_collection]
+
+if {$aclr_counter == 0 &&  $clrn_counter == 0 && $num_sync_count > 0} {
+    set_max_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] 100
+    set_min_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] -100
+}
+
+if {$aclr_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+}
+
+if {$clrn_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+}
+ 11 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 2 ip 3 sys 26 sys_s10_user_rst_clkgate_0 32 altera_s10_user_rst_clkgate_1947 5 synth 35 altera_s10_user_rst_clkgate_s10.sdc 1876 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+#Create base clock with 100 MHz targetted for internal clocks if paths listed below found in the design
+
+#Stratix 10
+#s10_user_rst_clkgate_0|s10_user_rst_clkgate_0|lsm_gpo_out_user_reset~internal_clock.reg
+#s10_user_rst_clkgate_0|s10_user_rst_clkgate_0|lsm_gpo_out_user_reset~internal_clock.reg__nff
+
+#set intrl_clk_reg_count 0
+
+set intrl_clk_reg_collection [get_registers -nowarn "*\|*lsm_gpo_out_user_reset~internal_clock.*"]
+
+set intrl_clk_reg_count [ get_collection_size $intrl_clk_reg_collection ]
+
+set intrl_clock_count 0
+
+post_message -type info "current_instance = [get_current_instance]"
+
+if {$intrl_clk_reg_count > 0 && ![get_collection_size [get_clocks -nowarn {internal_clk}]]} {
+
+	create_clock -name {internal_clk} -period 10.000 -waveform {0.000 5.000} { *|*lsm_gpo_out_user_reset~internal_clock.* }
+
+	set_clock_groups -asynchronous -group [get_clocks {internal_clk}]
+
+	set intrl_clock_count [get_collection_size [get_clocks internal_clk]]
+	
+	post_message -type info "clock = [get_clocks {internal_clk}]"
+	
+	post_message -type info "number of internal_clk created = $intrl_clock_count"
+}
+
+
+ 9 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 11 issp_out_ip 36 altera_in_system_sources_probes_1921 5 synth 35 altera_in_system_sources_probes.sdc 4896 # (C) 2001-2023 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+
+# -----------------------------------------------------------------------------
+# This procedure constrains the max_delay (not skew) between the status bit regs.
+#
+# The hierarchy path to the status_bits CDC instance is required as an 
+# argument.
+# -----------------------------------------------------------------------------
+proc constrain_data_bits_max_delay { path } {
+
+    #set the to/from paths for stp_status_bits
+    set path_from $path|stp_status_bits_in_reg_acq\[*\]
+    set path_to $path|stp_status_bits_out_reg_tck\[*\]
+
+    #check if the paths to be constrained exist or not
+    set num_status_paths_from [get_collection_size [get_registers -nowarn $path_from]]
+    set num_status_paths_to [get_collection_size [get_registers -nowarn $path_to]]
+
+    #if either "to" or "from" paths donot exist, exit the .sdc gracefully
+    if {$num_status_paths_from > 0 && $num_status_paths_to > 0} {
+        #call to function to get the tck domain name and period
+        ## post_message -type warning "DEBUG: my path = $path|stp_status_bits_out_reg_tck*"
+        set max_delay_prd [expr [get_clk_info $path|stp_status_bits_out_reg_tck*]]
+        ## post_message -type warning "DEBUG: max delay is 1xclk_prd = $max_delay_prd"
+
+        #set the max delay as function of dst clk period
+        #max delay is 1xdsk clk period (because valid bit takes ~3 cycles in dst clk to go from src clk domain)
+        set_max_delay -from [ get_registers $path_from ] -to [ get_registers $path_to ] $max_delay_prd
+        set_max_skew -to [ get_registers $path_from ] $max_delay_prd
+    }  
+
+}
+
+# -----------------------------------------------------------------------------
+# This procedure is to find out the tck clk name and period
+#
+# The hierarchy path to the data_bits CDC instance is required as an 
+# argument.
+# -----------------------------------------------------------------------------
+proc get_clk_info { filter } {
+    ## post_message -type warning "DEBUG: Search for $filter"
+    set my_clk [get_fanins $filter -clock -stop_at_clocks]
+    ## post_message -type warning "DEBUG: my_clk = $my_clk"
+
+    foreach_in_collection clk $my_clk {
+        set clk_node_name [get_node_info -name $clk]
+        ## post_message -type warning "DEBUG:$clk_node_name \[get_node_info -name $clk\]"
+        set clks [get_clocks -nowarn -of_objects [get_registers $filter]]
+        ## post_message -type warning "DEBUG: $clks [llength $clks] get_clocks -of_objects \[get_registers $filter\]"
+        if {[get_collection_size $clks] == 0} {
+            ## post_message -type warning "DEBUG: clk clk period is not defined, setting max delay to 5ns"
+            post_message -type warning "In-System Source and Probe synchronous transfer clock is provided in '[get_current_instance]', but its clock period is not defined on '$clk_node_name'. If the clock period is defined in the project, please change the SDC file order such that the clock definition is evaluated before the In-System Source and Probe .sdc/.ip file. As a fallback, the delay is set based on the 5ns clock period (default 200MHz clock)"
+            set clk_prd 5
+            ## post_message -type warning "DEBUG: tck domain period (default): $clk_prd"
+        } else {
+            # In the case of multiple clock definitions, arbitrarily use the first clock in the list
+            foreach_in_collection clk $clks {
+                set clk_prd [get_clock_info $clk -period]
+                post_message -type info "In-System Source and Probe synchronous transfer clock is provided in '[get_current_instance]'. The clock period $clk_prd (ns) is defined on '$clk_node_name'. Data delay constraints are set on the CDC data path to/from the source/probe ports accordingly."
+                ## post_message -type warning "DEBUG: tck domain period: $clk_prd"  
+                break
+            }
+        }
+    }
+
+    return $clk_prd
+}
+
+
+constrain_data_bits_max_delay "[get_current_instance]|issp_impl|altsource_probe_body_inst|*|cdc_gen.probe_cdc_gen.probe_cdc"
+constrain_data_bits_max_delay "[get_current_instance]|issp_impl|altsource_probe_body_inst|*|cdc_gen.src_cdc_gen.src_cdc"
+ 9 0 2 H: 5 NiosV 17 inios-lab-24-3-v1 4 lab2 2 hw 3 sys 28 altera_reset_controller_1924 5 synth 27 altera_reset_controller.sdc 2326 # (C) 2001-2024 Intel Corporation. All rights reserved.
+# Your use of Intel Corporation's design tools, logic functions and other 
+# software and tools, and its AMPP partner logic functions, and any output 
+# files from any of the foregoing (including device programming or simulation 
+# files), and any associated documentation or information are expressly subject 
+# to the terms and conditions of the Intel Program License Subscription 
+# Agreement, Intel FPGA IP License Agreement, or other applicable 
+# license agreement, including, without limitation, that your use is for the 
+# sole purpose of programming logic devices manufactured by Intel and sold by 
+# Intel or its authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+
+
+# +---------------------------------------------------
+# | Cut the async clear paths
+# +---------------------------------------------------
+set aclr_counter 0
+set clrn_counter 0
+
+if {[get_current_instance] == ""} {set hpath ""} else {set hpath "[get_current_instance]|*"} 
+post_message -type info "Following instance found in the design -  $hpath"
+
+set aclr_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+set clrn_collection [get_pins -compatibility_mode -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+set num_sync_stage [get_registers -nocase -nowarn ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[*]]
+set num_sync_count [get_collection_size $num_sync_stage]   
+set aclr_counter [get_collection_size $aclr_collection]
+set clrn_counter [get_collection_size $clrn_collection]
+
+if {$aclr_counter == 0 &&  $clrn_counter == 0 && $num_sync_count > 0} {
+    set_max_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] 100
+    set_min_delay  -to [get_registers ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain[[expr $num_sync_count-1]]] -100
+}
+
+if {$aclr_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|aclr]
+}
+
+if {$clrn_counter > 0} {
+    set_false_path -to [get_pins -compatibility_mode -nocase ${hpath}alt_rst_sync_uq1|altera_reset_synchronizer_int_chain*|clrn]
+}
+ 1

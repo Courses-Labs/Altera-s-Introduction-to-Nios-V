@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ip name="In-System Sources &amp; Probes Intel FPGA IP">
+ <timestamp>2023-08-18T11:01:37.927</timestamp>
+ <file></file>
+ <old_version>19.2.0</old_version>
+ <new_version>19.2.1</new_version>
+ <old_family>Agilex 7</old_family>
+ <new_family>Stratix 10</new_family>
+</ip>
+
+<ip name="Configuration Clock Intel FPGA IP">
+ <timestamp>2023-08-18T11:01:38.454</timestamp>
+ <file></file>
+ <old_version>19.1.1</old_version>
+ <new_version>19.1.2</new_version>
+ <old_family>Agilex 7</old_family>
+ <new_family>Stratix 10</new_family>
+</ip>
+
+<ip name="Configuration Clock Intel FPGA IP">
+ <timestamp>2025-03-09T21:45:40.431374500</timestamp>
+ <file></file>
+ <old_version>19.1.2</old_version>
+ <new_version>19.1.4</new_version>
+</ip>
+
+<ip name="intel_niosv_g">
+ <timestamp>2025-03-09T21:46:57.804852400</timestamp>
+ <file>ip/sys/sys_intel_niosv_g_0.ip</file>
+ <old_version>1.0.0</old_version>
+ <new_version>3.0.0</new_version>
+ <changes>
+  <change>3.0.0</change>
+  <change>Parameter "Enable Error Detection and Status Reporting" has been added</change>
+  <change>Parameter to enable FPU "Enable Floating Point Unit" has been added</change>
+  <change>Parameters for Tightly Coupled Memory (TCM)- size , base address configuration and initialization file have been added</change>
+  <change>Parameter to enable Branch prediction "Enable Branch Prediction" has been added</change>
+  <change>Parameter to enable lockstep "Enable Lockstep" has been added</change>
+  <change>Parameter "Enable Single Bit Correction" has been added</change>
+  <change>When Error Detection and Status Reporting is enabled, a conduit interface with two output ports indicating ECC status and ECC source is added to the core, same interface is used when Single Bit Correction is enabled</change>
+  <change>AXI4 lite Interfaces for Tightly Coupled Slaves (TCS) are added when respective TCM size is &gt; 0</change>
+  <change>When lockstep is enabled, respective ports are added to the core top</change>
+  <change>Support added for Error Detection and ECC Status Reporting for internal core memories</change>
+  <change>Support for Single Precision Floating point unit (FPU) has been added</change>
+  <change>Support for Tightly Coupled Memory (TCM) has been added</change>
+  <change>Bug case which resulted in incorrect values of registers when read in debug mode has been fixed</change>
+  <change>Add new pipeline stage (M1 stage), now 6-stage pipeline to improve IPC</change>
+  <change>Performance/Area optimization- remove branch stalls, change victim buffer implementation in lsu</change>
+  <change>Performance/Area optimization- Instruction decoder, ALU, hardware multiplier</change>
+  <change>mtime compare update</change>
+  <change>Enabling Branch Prediction yields better coremark and dhrystone numbers (IPC)</change>
+  <change>Support added for Single bit correction for internal core memories</change>
+  <change>Lockstep support added for core</change>
+ </changes>
+</ip>
+
+<ip name="altera_avalon_jtag_uart">
+ <timestamp>2025-03-09T21:46:58.031406300</timestamp>
+ <file>ip/sys/sys_jtag_uart_0.ip</file>
+ <old_version>19.2.1</old_version>
+ <new_version>19.2.4</new_version>
+</ip>
+
+<ip name="altera_avalon_onchip_memory2">
+ <timestamp>2025-03-09T21:46:58.174421700</timestamp>
+ <file>ip/sys/sys_onchip_memory2_0.ip</file>
+ <old_version>19.3.7</old_version>
+ <new_version>19.3.9</new_version>
+</ip>
+
+<ip name="altera_s10_user_rst_clkgate">
+ <timestamp>2025-03-09T21:46:58.363269700</timestamp>
+ <file>ip/sys/sys_s10_user_rst_clkgate_0.ip</file>
+ <old_version>19.4.4</old_version>
+ <new_version>19.4.7</new_version>
+</ip>

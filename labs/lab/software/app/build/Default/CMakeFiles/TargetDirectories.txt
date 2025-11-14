@@ -1,0 +1,8 @@
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/CMakeFiles/hello.elf.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/CMakeFiles/create-objdump.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/CMakeFiles/niosv-stack-report.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/CMakeFiles/edit_cache.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/CMakeFiles/rebuild_cache.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/bsp/CMakeFiles/hal2_bsp.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/bsp/CMakeFiles/edit_cache.dir
+H:/NiosV/inios-lab-24-3-v1/lab/software/app/build/Default/bsp/CMakeFiles/rebuild_cache.dir
